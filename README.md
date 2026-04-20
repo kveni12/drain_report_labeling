@@ -1,5 +1,6 @@
-# LLM-Report-Labeling
-This is the accompanying repository for the Paper _Is open-source there yet? A comparative study on commercial and open-source LLMs in their ability to label Chest X-Ray reports_.
+# Drain report labeling
+
+Code for labeling chest X-ray reports with GPT-4 and open-source LLMs (vLLM / OpenAI-compatible API). Accompanies the paper _Is open-source there yet? A comparative study on commercial and open-source LLMs in their ability to label Chest X-Ray reports_.
 
 The repository contains the code that was used to perform the labeling of chest x-ray reports using GPT-4 and different open-source Large Language Models hosted that were locally hosted through vLLM. 
 
