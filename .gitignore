@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment / secrets
+.env
+*.db
+
+# Node
+node_modules/
+dist/
+build/
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+
+# Logs and job outputs
+*.log
+*.out
+
+# Data drops (keep tiny committed samples)
+*.csv
+!data/ehr_feed.sample.csv
+*.xlsx
+*.parquet

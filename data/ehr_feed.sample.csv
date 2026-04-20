@@ -1,0 +1,4 @@
+patient_id,timestamp,output_ml,wbc,crp,temp_c,duration_days,complications
+P-1001,2026-03-31T09:05:00,24,9.8,7.2,37.1,5,false
+P-1002,2026-03-31T09:05:00,61,13.2,16.8,38.2,3,true
+P-1003,2026-03-31T09:06:30,17,8.1,4.9,36.9,6,false

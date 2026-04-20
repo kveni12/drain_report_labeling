@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IR Drain Triage Console</title>
+    <link rel="stylesheet" href="/static/app.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <h1>IR Drain Triage Console</h1>
+        <p class="sub">Clinical Decision Support</p>
+      </div>
+      <div class="top-status">
+        <span id="ehrState" class="chip">EHR Pull: initializing</span>
+        <span id="wsState" class="chip">Stream: connecting</span>
+      </div>
+    </header>
+
+    <div class="layout">
+      <aside class="queue">
+        <div class="queue-head">
+          <h2>Active Queue</h2>
+          <p id="queueCounts"></p>
+        </div>
+        <div id="patientList" class="patient-list"></div>
+      </aside>
+
+      <main class="main">
+        <section class="banner panel" id="patientHeader"></section>
+
+        <section class="metrics" id="metrics"></section>
+
+        <section class="grid2">
+          <section class="panel">
+            <div class="panel-title">Drain Output Timeline</div>
+            <svg id="chart" viewBox="0 0 900 260" preserveAspectRatio="none"></svg>
+          </section>
+
+          <section class="panel recommendation" id="recommendation"></section>
+        </section>
+      </main>
+    </div>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>
