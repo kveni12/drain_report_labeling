@@ -16,7 +16,7 @@ Follow these steps to perform the local LLM inference:
 
 ## Optional dashboard
 
-A small FastAPI + Vite demo dashboard lives under `backend/` and `frontend/`. See _DASHBOARD_SETUP.md_ and `docker-compose.yml`.
+A small FastAPI dashboard (served from the backend, no separate frontend) lives under `backend/`. See _DASHBOARD_SETUP.md_ and `docker-compose.yml`.
 
 ## Paper 
 TBD 

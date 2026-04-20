@@ -28,7 +28,7 @@ from .websocket_manager import ConnectionManager
 
 DATA_DIR = os.getenv("DATA_DIR", "/data")
 REPO_ROOT = str(Path(__file__).resolve().parent.parent.parent)
-ALLOWED_ORIGINS = os.getenv("ALLOWED_ORIGINS", "http://localhost:5173").split(",")
+ALLOWED_ORIGINS = os.getenv("ALLOWED_ORIGINS", "http://localhost:8000").split(",")
 
 app = FastAPI(title="IR Drain Management Dashboard API", version="0.1.0")
 app.add_middleware(
